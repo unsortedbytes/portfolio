@@ -5,6 +5,32 @@ import StarfieldBg from './StarfieldBg';
 
 const projects = [
   {
+    title: 'Aavira',
+    year: '2026',
+    description: 'Mumbai rental platform built for a PropTech hackathon: verified listings, one honest cost quote, no token before a completed visit, and token money held in escrow until move-in',
+    features: [
+      'State machines for listings, visits, and tokens, with every transition audited',
+      'Row locks, optimistic versioning, and idempotency keys for safe concurrent bookings',
+      'Append-only escrow ledger: release needs both move-in confirmations, expired holds refund',
+      'Concurrency and API tests running against real PostgreSQL via Testcontainers',
+    ],
+    tags: ['Java 21', 'Spring Boot', 'PostgreSQL', 'Flyway', 'Testcontainers'],
+    github: 'https://github.com/unsortedbytes/aavira',
+  },
+  {
+    title: 'Ivy: AI Essay Counselor',
+    year: '2026',
+    description: 'Voice-first AI coach that helps college applicants find their story and structure their essay, without ever writing it for them',
+    features: [
+      'Real-time voice sessions over the Gemini Live API, with typing as a fallback',
+      'Strategist model drafts essay sections whose word budgets add up exactly to the limit',
+      'Live structure editing, plus a downloadable PDF report built with ReportLab',
+      'Server-side guardrails screen off-topic requests and prompt injection',
+    ],
+    tags: ['Django', 'Next.js', 'Gemini Live', 'MongoDB', 'Docker'],
+    github: 'https://github.com/unsortedbytes/ai-counselor-ivy',
+  },
+  {
     title: 'Distributed File Storage',
     year: '2026',
     description: 'Peer-to-peer file storage network in Go with decentralized node discovery, data replication, and redundancy',

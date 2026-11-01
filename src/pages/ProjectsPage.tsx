@@ -7,7 +7,7 @@ interface LiveProject {
     title: string;
     description: string;
     category: string;
-    liveUrl: string;
+    liveUrl?: string; // omit until deployed; the card then links to the source
     github: string;
     tags: string[];
     accent: string;
@@ -15,6 +15,25 @@ interface LiveProject {
 
 // Newest first — add new projects at the top; numbering is automatic.
 const liveProjects: LiveProject[] = [
+    {
+        title: "Aavira",
+        description:
+            "Mumbai rental platform from a PropTech hackathon: verified listings, one honest cost quote, no token before a completed visit, and token money held in escrow until move-in.",
+        category: "Backend",
+        github: "https://github.com/unsortedbytes/aavira",
+        tags: ["Java 21", "Spring Boot", "PostgreSQL"],
+        accent: "from-sky-500/50 to-indigo-400/30",
+    },
+    {
+        title: "Ivy: AI Essay Counselor",
+        description:
+            "Voice-first AI coach that helps college applicants find their story and build a word-budgeted essay structure, with a downloadable PDF report. Ivy never writes the essay.",
+        category: "AI App",
+        liveUrl: "https://ai-counselor-ivy.vercel.app",
+        github: "https://github.com/unsortedbytes/ai-counselor-ivy",
+        tags: ["Django", "Next.js", "Gemini Live"],
+        accent: "from-fuchsia-500/50 to-violet-400/30",
+    },
     {
         title: "Job Application Tracker",
         description:
@@ -66,6 +85,8 @@ const liveProjects: LiveProject[] = [
         accent: "from-emerald-500/50 to-teal-400/30",
     },
 ];
+
+const deployedCount = liveProjects.filter((p) => p.liveUrl).length;
 
 const GithubIcon = () => (
     <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
@@ -130,7 +151,7 @@ const ProjectsPage: React.FC = () => {
                             <span className="gradient-text">Projects</span>
                         </h1>
                         <p className="text-zinc-500 text-sm max-w-sm">
-                            Click any card to open the project live.
+                            Click any card to open the project.
                         </p>
                     </div>
                 </ScrollReveal>
@@ -139,8 +160,8 @@ const ProjectsPage: React.FC = () => {
                 <ScrollReveal delay={100} direction="up">
                     <div className="flex gap-6 mb-14 mt-8 border-y border-zinc-800/60 py-5">
                         {[
-                            { num: liveProjects.length, label: 'Live apps' },
-                            { num: '100%', label: 'Deployed' },
+                            { num: deployedCount, label: 'Live apps' },
+                            { num: `${deployedCount}/${liveProjects.length}`, label: 'Deployed' },
                             { num: 'Vercel', label: 'Hosted on' },
                         ].map((s) => (
                             <div key={s.label}>
@@ -160,7 +181,7 @@ const ProjectsPage: React.FC = () => {
                             direction={i % 2 === 0 ? 'left' : 'right'}
                         >
                             <SpotlightCard
-                                href={project.liveUrl}
+                                href={project.liveUrl ?? project.github}
                                 className="hover-lift relative flex flex-col bg-zinc-900 border border-zinc-800 hover:border-zinc-700 rounded-2xl overflow-hidden group transition-colors duration-300 h-full"
                             >
                                 {/* Particle network background */}
@@ -177,10 +198,16 @@ const ProjectsPage: React.FC = () => {
                                             <span className="text-xs font-mono text-amber-400 bg-amber-400/10 border border-amber-400/20 px-2.5 py-0.5 rounded-full">
                                                 {project.category}
                                             </span>
-                                            <span className="flex items-center gap-1.5 text-xs text-zinc-600 font-mono">
-                                                <span className="live-dot !w-[5px] !h-[5px]" />
-                                                live
-                                            </span>
+                                            {project.liveUrl ? (
+                                                <span className="flex items-center gap-1.5 text-xs text-zinc-600 font-mono">
+                                                    <span className="live-dot !w-[5px] !h-[5px]" />
+                                                    live
+                                                </span>
+                                            ) : (
+                                                <span className="text-xs text-zinc-600 font-mono">
+                                                    not deployed yet
+                                                </span>
+                                            )}
                                         </div>
                                         <span className="text-5xl font-black leading-none font-mono select-none text-zinc-800 group-hover:text-zinc-700 transition-colors duration-500">
                                             {String(i + 1).padStart(2, '0')}
@@ -220,7 +247,7 @@ const ProjectsPage: React.FC = () => {
                                     {/* Footer */}
                                     <div className="flex items-center justify-between border-t border-zinc-800/60 group-hover:border-zinc-700/60 pt-4 transition-colors duration-300">
                                         <div className="btn-shine flex items-center gap-2 text-xs font-bold text-zinc-950 bg-amber-400 group-hover:bg-amber-300 px-5 py-2 rounded-full transition-colors duration-200">
-                                            Open Live
+                                            {project.liveUrl ? 'Open Live' : 'View Source'}
                                             <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5}
                                                     d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -248,7 +275,7 @@ const ProjectsPage: React.FC = () => {
                 <ScrollReveal delay={480} direction="fade">
                     <div className="mt-14 pt-6 border-t border-zinc-800 flex items-center justify-between">
                         <p className="text-zinc-700 font-mono text-xs">
-                            {liveProjects.length} projects · all deployed
+                            {liveProjects.length} projects · {deployedCount} deployed
                         </p>
                         <a
                             href="https://github.com/unsortedbytes"

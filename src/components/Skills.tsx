@@ -33,7 +33,7 @@ const CountUp: React.FC<{ to: number; suffix?: string; duration?: number }> = ({
 };
 
 const ALL_SKILLS = [
-  'Rust', 'Python', 'TypeScript', 'Go', 'C++', 'gRPC', 'FastAPI', 'Django', 'React', 'Next.js',
+  'Rust', 'Python', 'TypeScript', 'Go', 'Java', 'C++', 'gRPC', 'FastAPI', 'Django', 'Spring Boot', 'React', 'Next.js',
   'Node.js', 'PostgreSQL', 'MongoDB', 'Redis', 'Docker', 'Kubernetes', 'AWS', 'Linux', 'Nginx', 'Git', 'Prisma',
 ];
 
@@ -41,11 +41,11 @@ const Skills: React.FC = () => {
   const categories = [
     {
       label: 'Languages',
-      skills: ['Rust', 'Python', 'TypeScript', 'JavaScript', 'Go', 'C++', 'C', 'Solidity', 'C#'],
+      skills: ['Rust', 'Python', 'TypeScript', 'JavaScript', 'Go', 'Java', 'C++', 'C', 'Solidity', 'C#'],
     },
     {
       label: 'Frameworks',
-      skills: ['FastAPI', 'Django', 'Node.js', 'Express', 'React', 'Next.js', 'NextAuth.js', 'ShadCN'],
+      skills: ['FastAPI', 'Django', 'Spring Boot', 'Node.js', 'Express', 'React', 'Next.js', 'NextAuth.js', 'ShadCN'],
     },
     {
       label: 'Databases & ORMs',
