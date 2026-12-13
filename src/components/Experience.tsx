@@ -6,10 +6,22 @@ import CircuitBg from "./CircuitBg";
 const Experience: React.FC = () => {
     const experiences = [
         {
+            title: "Associate Software Developer",
+            company: "Algorithms Software Pvt. Ltd. (Xpedeon)",
+            location: "Mumbai, India",
+            period: "Dec 2026 – Present",
+            type: "Full-time",
+            description: [
+                "Developing reusable pick forms for the new version of Xpedeon construction ERP using C#, Blazor Server and DevExpress, enabling users to search, filter and select records through DxGrid pop-ups",
+                "Building responsive ERP UI features with component-based design, covering data binding, validation and state management, with business logic separated into code-behind classes",
+            ],
+            tags: ["C#", "Blazor Server", "DevExpress", ".NET"],
+        },
+        {
             title: "Software Developer",
             company: "House of Amber Advisory Private Limited",
             location: "Mumbai, India · Onsite",
-            period: "May 2025 – Present",
+            period: "May 2025 – Dec 2026",
             type: "Full-time",
             description: [
                 "Designed and scaled high-performance backend services using Python and FastAPI for enterprise-grade applications",

@@ -53,7 +53,7 @@ const Terminal: React.FC = () => {
                     addOutput([
                         "About unsortedbytes:",
                         "A backend-focused software developer with experience in Python, FastAPI, Rust, and cloud infrastructure.",
-                        "Currently working at House of Amber, building scalable enterprise applications.",
+                        "Currently working at Xpedeon (Algorithms Software), building a construction ERP with C# and Blazor.",
                         "",
                         "IIT Kharagpur graduate and a passionate programmer who loves building practical and production-ready systems.",
                         "",
@@ -64,7 +64,7 @@ const Terminal: React.FC = () => {
                 run: () =>
                     addOutput([
                         "Technical Skills:",
-                        "  Languages: Rust, Golang, TypeScript, Python, Java, C++, C",
+                        "  Languages: Rust, Golang, TypeScript, Python, Java, C#, C++, C",
                         "  Backend:   FastAPI, Django, Spring Boot, Node.js, Express",
                         "  Frontend:  React, Next.js, Tailwind CSS",
                         "  Databases: PostgreSQL, MongoDB, Redis, MySQL",
@@ -116,8 +116,13 @@ const Terminal: React.FC = () => {
                     addOutput([
                         "Work Experience:",
                         "",
+                        "Associate Software Developer",
+                        "Xpedeon (Algorithms Software) | Dec 2026 - Present",
+                        "  • Building reusable pick forms for Xpedeon construction ERP",
+                        "  • Tech: C#, Blazor Server, DevExpress",
+                        "",
                         "Software Developer",
-                        "House of Amber | May 2025 - Present",
+                        "House of Amber | May 2025 - Dec 2026",
                         "  • Built 100+ RESTful APIs with Python & FastAPI",
                         "  • Deployed containerized services on AWS Kubernetes",
                         "  • Tech: Python, FastAPI, Docker, AWS, Kubernetes",
@@ -242,7 +247,7 @@ const Terminal: React.FC = () => {
                 run: () =>
                     addOutput([
                         "unsortedbytes",
-                        "Software Developer @ House of Amber",
+                        "Associate Software Developer @ Xpedeon",
                         "B.Tech, Mechanical Engineering | IIT Kharagpur",
                         "Software Developer | Backend Specialist",
                         "",
@@ -390,7 +395,7 @@ const Terminal: React.FC = () => {
                     "",
                     "unsortedbytes — Software Developer | Backend Specialist | IIT Kharagpur",
                     "Backend developer working with Python, FastAPI, Rust and cloud",
-                    "infrastructure, currently at House of Amber.",
+                    "infrastructure, currently at Xpedeon.",
                     "",
                 ]),
         };

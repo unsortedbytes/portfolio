@@ -199,7 +199,7 @@ const Hero: React.FC = () => {
                     <p className="text-sm md:text-base text-zinc-400 max-w-xl mx-auto mb-10 leading-relaxed">
                         Building scalable backend systems with Python, FastAPI, and cloud
                         infrastructure. Currently at{" "}
-                        <span className="text-amber-400 font-medium">House of Amber</span>.
+                        <span className="text-amber-400 font-medium">Xpedeon</span>.
                     </p>
 
                     {/* Tech stack badges */}

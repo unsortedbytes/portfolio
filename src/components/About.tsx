@@ -33,9 +33,10 @@ const About: React.FC = () => {
                             </p>
                             <p className="text-zinc-300 leading-relaxed">
                                 At{" "}
-                                <span className="text-amber-400 font-medium">House of Amber</span>,
-                                I design and ship backend services built on Python, FastAPI, and
-                                AWS. Outside of work, I build distributed systems in Go, write Rust
+                                <span className="text-amber-400 font-medium">Xpedeon</span>,
+                                I build features for a construction ERP using C#, Blazor Server, and
+                                DevExpress. Before that, at House of Amber, I designed and shipped
+                                backend services built on Python, FastAPI, and AWS. Outside of work, I build distributed systems in Go, write Rust
                                 for CLI tooling and cryptography, and explore systems internals.
                             </p>
                         </div>
@@ -51,8 +52,8 @@ const About: React.FC = () => {
                             },
                             {
                                 label: "Currently",
-                                primary: "House of Amber Advisory",
-                                secondary: "Software Developer · Mumbai, Onsite",
+                                primary: "Algorithms Software (Xpedeon)",
+                                secondary: "Associate Software Developer · Mumbai",
                             },
                             {
                                 label: "Focus",

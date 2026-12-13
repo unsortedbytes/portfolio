@@ -45,7 +45,7 @@ const Skills: React.FC = () => {
     },
     {
       label: 'Frameworks',
-      skills: ['FastAPI', 'Django', 'Spring Boot', 'Node.js', 'Express', 'React', 'Next.js', 'NextAuth.js', 'ShadCN'],
+      skills: ['FastAPI', 'Django', 'Spring Boot', 'Node.js', 'Express', 'React', 'Next.js', 'NextAuth.js', 'ShadCN', 'Blazor'],
     },
     {
       label: 'Databases & ORMs',
