@@ -20,9 +20,9 @@ const PARTICLES = Array.from({ length: 22 }, (_, i) => {
 
 /* ── Boot code lines ── */
 const BOOT_LINES = [
-    { text: "$ uvicorn app:app --host 0.0.0.0 --reload", color: "text-amber-400/50" },
+    { text: "$ dotnet run --project Xpedeon.Web", color: "text-amber-400/50" },
     { text: "INFO:  Starting server — unsortedbytes v2.0",  color: "text-zinc-600" },
-    { text: "INFO:  Stack: Python · FastAPI · Rust · AWS",  color: "text-zinc-600" },
+    { text: "INFO:  Stack: C# · .NET · Blazor · Python",   color: "text-zinc-600" },
     { text: "INFO:  Kubernetes nodes: healthy ✓",           color: "text-zinc-600" },
     { text: "INFO:  Status: open to collaborate ✓",         color: "text-emerald-700" },
 ];
@@ -64,6 +64,7 @@ const Hero: React.FC = () => {
     const typingText = useTypingEffect(
         [
             "Software Developer",
+            "C# & .NET Developer",
             "Backend Specialist",
             "Cloud Infrastructure Engineer",
             "Python & FastAPI Expert",
@@ -197,14 +198,14 @@ const Hero: React.FC = () => {
 
                     {/* Description */}
                     <p className="text-sm md:text-base text-zinc-400 max-w-xl mx-auto mb-10 leading-relaxed">
-                        Building scalable backend systems with Python, FastAPI, and cloud
-                        infrastructure. Currently at{" "}
+                        Building enterprise applications with C#, .NET, and Blazor, backed by
+                        scalable Python and cloud services. Currently at{" "}
                         <span className="text-amber-400 font-medium">Xpedeon</span>.
                     </p>
 
                     {/* Tech stack badges */}
                     <div className="flex flex-wrap justify-center gap-2 mb-10">
-                        {["Python", "FastAPI", "Rust", "Docker", "Kubernetes", "AWS"].map((tech) => (
+                        {["C#", ".NET", "Blazor", "Python", "FastAPI", "Docker", "AWS"].map((tech) => (
                             <span
                                 key={tech}
                                 className="shimmer-tag font-mono text-xs text-zinc-500 border border-zinc-800 hover:border-amber-400/40 hover:text-amber-400 px-2.5 py-1 rounded transition-colors duration-200"

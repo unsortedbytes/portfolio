@@ -24,8 +24,9 @@ const About: React.FC = () => {
                         <div className="card-glow relative overflow-hidden bg-zinc-800/40 border border-zinc-700/50 rounded-xl p-8">
                         <CardNetwork className="opacity-[0.2]" />
                             <p className="text-zinc-300 leading-relaxed mb-4">
-                                I'm a software developer focused on backend engineering and
-                                systems programming, with a B.Tech in Mechanical Engineering
+                                I'm a software developer whose core strength is{" "}
+                                <span className="text-amber-400 font-medium">C# and .NET</span>,
+                                alongside backend engineering and systems programming, with a B.Tech in Mechanical Engineering
                                 from{" "}
                                 <span className="text-amber-400 font-medium">IIT Kharagpur</span>{" "}
                                 (GPA: 7.64/10). I gravitate toward problems where performance and
@@ -57,8 +58,8 @@ const About: React.FC = () => {
                             },
                             {
                                 label: "Focus",
-                                primary: "Backend & Systems",
-                                secondary: "Python · Rust · Go · Distributed Systems",
+                                primary: "C# / .NET & Backend",
+                                secondary: "C# · .NET · Blazor · Python · Rust · Go",
                             },
                             {
                                 label: "For fun",

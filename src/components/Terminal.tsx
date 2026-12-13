@@ -52,7 +52,7 @@ const Terminal: React.FC = () => {
                 run: () =>
                     addOutput([
                         "About unsortedbytes:",
-                        "A backend-focused software developer with experience in Python, FastAPI, Rust, and cloud infrastructure.",
+                        "A software developer strongest in C# and .NET, with backend experience in Python, FastAPI, Rust, and cloud infrastructure.",
                         "Currently working at Xpedeon (Algorithms Software), building a construction ERP with C# and Blazor.",
                         "",
                         "IIT Kharagpur graduate and a passionate programmer who loves building practical and production-ready systems.",
@@ -64,8 +64,8 @@ const Terminal: React.FC = () => {
                 run: () =>
                     addOutput([
                         "Technical Skills:",
-                        "  Languages: Rust, Golang, TypeScript, Python, Java, C#, C++, C",
-                        "  Backend:   FastAPI, Django, Spring Boot, Node.js, Express",
+                        "  Languages: C#, Rust, Golang, TypeScript, Python, Java, C++, C",
+                        "  Backend:   .NET, Blazor, FastAPI, Django, Spring Boot, Node.js, Express",
                         "  Frontend:  React, Next.js, Tailwind CSS",
                         "  Databases: PostgreSQL, MongoDB, Redis, MySQL",
                         "  DevOps:    Docker, Kubernetes, AWS",
@@ -249,7 +249,7 @@ const Terminal: React.FC = () => {
                         "unsortedbytes",
                         "Associate Software Developer @ Xpedeon",
                         "B.Tech, Mechanical Engineering | IIT Kharagpur",
-                        "Software Developer | Backend Specialist",
+                        "C# / .NET Developer | Backend Specialist",
                         "",
                     ]),
             },
@@ -393,8 +393,8 @@ const Terminal: React.FC = () => {
                                 `  ${name.padEnd(12, " ")}- ${spec.description}`,
                         ),
                     "",
-                    "unsortedbytes — Software Developer | Backend Specialist | IIT Kharagpur",
-                    "Backend developer working with Python, FastAPI, Rust and cloud",
+                    "unsortedbytes — C# / .NET Developer | Backend Specialist | IIT Kharagpur",
+                    "Developer working with C#, .NET, Blazor, Python, FastAPI and cloud",
                     "infrastructure, currently at Xpedeon.",
                     "",
                 ]),
